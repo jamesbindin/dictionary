@@ -12,7 +12,7 @@
         // add headers
         curl_setopt($ch, CURLOPT_HTTPHEADER, array(
             'App_id: 2d99e335',
-            'App_key: '
+            'App_key: ' . getenv('OXFORD_APP_KEY'),
         ));
 
         // set curl_exec to return result as variable
